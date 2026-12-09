@@ -1,0 +1,8 @@
+{{template "mail::layout" .}}
+
+{{define "content"}}
+<h1>{{.T.ConfirmHeading}}</h1>
+<p>{{.T.ConfirmBody}}</p>
+
+{{template "mail::button" (dict "Label" .T.ConfirmButton "URL" .ConfirmURL "Align" "center")}}
+{{end}}

@@ -1,0 +1,7 @@
+{{template "mail::layout" .}}
+
+{{define "content"}}
+{{.Content}}
+{{end}}
+
+{{define "subcopy"}}{{if .UnsubscribeURL}}<a href="{{.UnsubscribeURL}}">{{.T.Unsubscribe}}</a>{{end}}{{end}}
