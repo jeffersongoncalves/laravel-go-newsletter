@@ -2,6 +2,10 @@
 
 # Laravel Go Newsletter
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-newsletter?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-newsletter/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-newsletter/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-newsletter/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-newsletter?style=flat-square)](LICENSE.md)
+
 Newsletters for [Laravel for Go](https://go.laravel.com):
 
 - email groups with double opt-in: a subscribe form and a signed (7-day) confirm link;
