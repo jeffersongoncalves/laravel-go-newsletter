@@ -3,8 +3,8 @@ module github.com/jeffersongoncalves/laravel-go-newsletter
 go 1.27.4
 
 require (
-	github.com/yuin/goldmark v1.8.7
-	go.laravel.com v0.3.0
+	github.com/yuin/goldmark v1.8.8
+	go.laravel.com v0.4.0
 )
 
 require (
