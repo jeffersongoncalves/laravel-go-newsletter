@@ -759,7 +759,7 @@ func NewNewsletterMail(ctx context.Context, n Newsletter, memberID *int64) (News
 
 // Build renders newsletter::mail.raw (html content) or newsletter::mail.markdown, from the
 // sender when SenderEmail is set.
-func (m NewsletterMail) Build() lmail.Message {
+func (m NewsletterMail) Build(ctx context.Context) lmail.Message {
 	view := Namespace + "::mail.markdown"
 	if m.Newsletter.ContentType == ContentHTML {
 		view = Namespace + "::mail.raw"
@@ -790,7 +790,7 @@ func NewConfirmSubscriptionMail(ctx context.Context, member EmailGroupMember) (C
 }
 
 // Build renders newsletter::mail.confirm-subscription.
-func (m ConfirmSubscriptionMail) Build() lmail.Message {
+func (m ConfirmSubscriptionMail) Build(ctx context.Context) lmail.Message {
 	return lmail.Message{Subject: m.T.ConfirmSubject, View: Namespace + "::mail.confirm-subscription", Data: m}
 }
 
